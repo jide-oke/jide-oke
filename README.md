@@ -1,4 +1,5 @@
-## Hi there 👋
+DDR Navigation v1.0
+![ddrgif](https://github.com/user-attachments/assets/c7365922-05ee-4234-a4e4-2d091dd2d076)
 
 <!--
 **jide-oke/jide-oke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
