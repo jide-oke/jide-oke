@@ -1,4 +1,6 @@
-DDR Navigation v1.0
+I enjoy making stuff. Below are some stuff I made!
+
+⬅⬆⬇⬅[DDR Navigation v1.0](https://github.com/jide-oke/ddr_navigation/tree/main)
 ![ddrgif](https://github.com/user-attachments/assets/c7365922-05ee-4234-a4e4-2d091dd2d076)
 
 <!--
